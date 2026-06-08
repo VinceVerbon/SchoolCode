@@ -4,8 +4,19 @@ Start here for any documentation about this repo.
 
 ## Structure
 
+- `les/` — **lesinhoud voor de kinderen.** Korte zinnen, veel beeld, middenbouw-niveau. Per lesonderdeel één bestand. Schrijfregels + index in `les/README.md`.
+- `toelichting/` — **docent-toelichting** (Vince, lerares, hergebruikers). Hardware-specs, leerdoelen, valkuilen, didactiek-rationale, project-brede keuzes. Schrijfregels + index in `toelichting/README.md`. Researcher-output staat onder `toelichting/research/`.
+- `backlog.md` — voorgestelde features en changes. Vince kiest welke opgepakt worden; ondersteunt parallelle chats via worktree + crosslog.
+- `multi-chat-coordinator.md` — coördinator/worker-patroon voor parallelle Claude-sessies (Chat A = coördinator, B/C/… = workers; heartbeat-cadans, claim-flow, verificatie). **Worker-chats lezen dit direct na claim.**
+- `team-roles.md` — rolverdeling van de drie workers (B=lesbouwer, C=techneut, D=researcher) inclusief verwijzing naar de agent-definities in `E:\MyAI\claude\agents\`.
+- `worker-quickstart.md` — **BINDEND** voor alle worker-chats. Drie ijzeren regels (60s heartbeat, crosslog vóór elke werk-actie, stop bij blocked), stap-voor-stap startup, heartbeat-disciplines, anti-patronen. Lezen voordat je iets anders doet.
 - `releaselog.md` — short bilingual (EN/NL) index of every tagged release.
 - `release-notes/vX.Y.Z.md` — narrative release notes per version (Summary, Highlights, Known Issues, Deployment notes).
+- `../sessions/` — narratief logboek per werksessie (één bestand per sessie). Zie `../sessions/README.md`.
+
+## Documentatie-splitsing les/ vs toelichting/
+
+Hard: alles wat lesbouwer schrijft gaat in **één** van die twee, nooit gemengd. Per lesonderdeel twee bestanden — bv. `les/01-elektronica.md` voor de kinderen, `toelichting/01-elektronica-notes.md` voor de docent. Schrijfregels staan in elk submap-README.
 
 ## Conventions
 
